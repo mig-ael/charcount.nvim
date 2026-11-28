@@ -1,5 +1,6 @@
+<h1 align="center">charcount.nvim</h1>
+
 <p align="center">
-  <b>charcount.nvim</b><br>
   Live character and word counts for the current line and the whole file, in your Neovim statusline.
 </p>
 
